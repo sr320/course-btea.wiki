@@ -47,5 +47,25 @@ First fail.
 
 <img src="http://eagle.fish.washington.edu/cnidarian/skitch/System_Update_Required_1BB9A08A.png" alt="System_Update_Required_1BB9A08A.png"/>
 
+---
+
+Did a Windows update..
+
+seems fine.
+
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/GitHub_1BB9B5FB.png" alt="GitHub_1BB9B5FB.png"/>
+
+Going to set-up new repo (for safety)
+
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/GitHub_1BB9B6E5.png" alt="GitHub_1BB9B6E5.png"/>
+
+
+---
+
+
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/GitHub_1BB9B82B.png" alt="GitHub_1BB9B82B.png"/>
+
+
+
 
 
