@@ -8,7 +8,7 @@ If you have the time prior to the course, there are several things you can can d
 * [SageMath Cloud](https://cloud.sagemath.com) 
 * [Galaxy](https://usegalaxy.org)
 
-###Please review content below:
+###Please review these webpages:
 
 * [Markdown](https://help.github.com/articles/markdown-basics/)
 * [Jupyter - fomerly IPython Notebook](https://jupyter.org/)
@@ -19,6 +19,27 @@ If you have the time prior to the course, there are several things you can can d
 
 ##Computing Environments and Software
 This course will be taught using lab computers or personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages.  All lab computers should already have the below software installed. **If you are using your own computer here is a list of the software we will be using.**
+
+---
+### Text Editor
+A good text editor will be very useful. Ther are several built in options with nano recommended by [Software Carpentry](https://software-carpentry.org/). For this course I suggest stand alone applications. 
+
+**Windows**
+
+- [MarkdownPad](http://markdownpad.com/)
+- [Notepad++](http://notepad-plus-plus.org/)
+- [Sublime Text](http://www.sublimetext.com/)
+
+
+**Mac OS X**
+
+- [Text Wrangler](http://www.barebones.com/products/textwrangler/)
+-  [Sublime Text](http://www.sublimetext.com/)
+- 
+**Linux**
+- [Gedit](https://wiki.gnome.org/Apps/Gedit)
+- [Kate](http://kate-editor.org/)
+- [Sublime Text](http://www.sublimetext.com/)
 
 We will be using the "command-line", specifically the Bash shell. Below is information for this for different operating systems taken from the [Software Carpentry](https://software-carpentry.org/) website.
 
