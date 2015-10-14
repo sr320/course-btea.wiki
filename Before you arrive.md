@@ -98,7 +98,10 @@ To download the software you will need to register. See <https://www.broadinstit
 - [Tophat](https://ccb.jhu.edu/software/tophat/index.shtml)
 - [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 - [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
-- 
+
+
+---
+
 Here is a list of free web services we will likely use during the course
 
 - [DAVID](https://david.ncifcrf.gov/)    
