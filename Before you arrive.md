@@ -87,6 +87,8 @@ We will be using GitHub, a Web-based Git repository hosting service. It offers d
 
 - [GitHub Desktop](https://desktop.github.com/) is available for Mac and Windows
 
+---
+
 ### Jupyter
 Formerly IPython Notebook
 
