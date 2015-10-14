@@ -1,6 +1,6 @@
 List of software, commands etc used.
 
-- Jupyter
+- Jupyter (IPython Notebook)
 - FastQC
 - trim galore
 - Bedtools
