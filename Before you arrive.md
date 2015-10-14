@@ -35,7 +35,8 @@ A good text editor will be very useful. Ther are several built in options with n
 
 - [Text Wrangler](http://www.barebones.com/products/textwrangler/)
 -  [Sublime Text](http://www.sublimetext.com/)
-- 
+
+
 **Linux**
 - [Gedit](https://wiki.gnome.org/Apps/Gedit)
 - [Kate](http://kate-editor.org/)
