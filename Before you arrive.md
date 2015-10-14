@@ -82,6 +82,11 @@ The default shell is usually Bash, but if your machine is set up differently you
 
 ---
 
+### GitHub Local Clients
+We will be using GitHub, a Web-based Git repository hosting service. It offers distributed revision control of Git as well as adding its own features. 
+
+- [GitHub Desktop](https://desktop.github.com/) is available for Mac and Windows
+
 ### Jupyter
 Formerly IPython Notebook
 
