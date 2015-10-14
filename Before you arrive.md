@@ -14,6 +14,7 @@ If you have the time prior to the course, there are several things you can can d
 * [Jupyter](https://jupyter.org/) -  formerly IPython Notebook
 * [IGV](http://www.broadinstitute.org/igv/) 
 
+
 ---
 
 
@@ -177,6 +178,10 @@ Here is a list of free web services we will likely use during the course
 > Publisher: O'Reilly Media           
 > Final Release Date: July 2015          
 > Pages: 538
+
+* [The Supplementary Material Repository for Bioinformatics Data Skills](https://github.com/vsbuffalo/bds-files)
+
+
 
 ---
 
