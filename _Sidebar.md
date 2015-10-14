@@ -1,1 +1,1 @@
-[Before you arrive!](https://github.com/sr320/course-btea/wiki/Before-you-arrive)
+## [Before you arrive!](https://github.com/sr320/course-btea/wiki/Before-you-arrive)
