@@ -85,6 +85,8 @@ The default shell in all versions of Mac OS X is bash, so no need to install any
 
 The default shell is usually Bash, but if your machine is set up differently you can run it by opening a terminal and typing `bash`. 
 
+**Note you should be able to run bash shell on any platform within Jupyter, once installed**
+
 ---
 
 ### GitHub Local Clients
