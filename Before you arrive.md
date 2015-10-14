@@ -51,6 +51,11 @@ A good text editor will be very useful. Ther are several built in options with n
 ### Markdown Editors
 We will use [Markdown](https://help.github.com/articles/markdown-basics/).  Below are some recommended editors. Text editors above would also work.
 
+**Browser-based**
+
+- Jupyter will work - see below.
+
+
 **Windows**
 
 - [MarkdownPad](http://markdownpad.com/)
@@ -149,6 +154,7 @@ To download the software you will need to register. See <https://www.broadinstit
 - [Tophat](https://ccb.jhu.edu/software/tophat/index.shtml)
 - [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 - [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+- [Trim Galore]()
 
 
 ---
