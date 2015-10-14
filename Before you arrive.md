@@ -42,6 +42,10 @@ A good text editor will be very useful. Ther are several built in options with n
 - [Kate](http://kate-editor.org/)
 - [Sublime Text](http://www.sublimetext.com/)
 
+
+---
+
+
 We will be using the "command-line", specifically the Bash shell. Below is information for this for different operating systems taken from the [Software Carpentry](https://software-carpentry.org/) website.
 
 ### The Bash Shell
