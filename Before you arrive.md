@@ -18,7 +18,9 @@ If you have the time prior to the course, there are several things you can can d
 
 
 ##Computing Environments and Software
-This course will be taught using lab computers or personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages.  All lab computers should already have the below software installed. **If you are using your own computer here is a list of the software we will be using.**  Any modern laptop should work fine. There will be some analysis that we will not complete during the course (given time constraints), however students should be able to clearly understand how to carryout the analysis. We will also be introducing students to cloud based options. Generally speaking, what we will be doing is more straightforward to do on Unix based machines, (Linux and MacOSx) though we will also show students  Windows based solutions.
+This course will be taught using lab computers or personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages.  All lab computers should already have the below software installed. **If you are using your own computer here is a list of the software we will be using.** 
+
+ Any modern laptop should work fine. There will be some analysis that we will not complete during the course (given time constraints), however students should be able to clearly understand how to carryout the analysis. We will also be introducing students to cloud based options. Generally speaking, what we will be doing is more straightforward to do on Unix based machines, (Linux and MacOSx) though we will also show students  Windows-centric solutions.
 
 ---
 
