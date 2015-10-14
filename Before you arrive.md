@@ -1,4 +1,4 @@
-If you have the time prior to the course, there are several things you can can do to get prepared for the course. These items are mostly getting accounts with web services. There is also a full list of software we plan to use in the event you wish to use your own computer.
+If you have the time prior to the course, there are several things you can can do to get prepared. These items are mostly getting accounts with web services. There is also a full list of software we plan to use in the event you wish to use your own computer.
 
 ###Please get an account with following online services:
 
@@ -11,44 +11,100 @@ If you have the time prior to the course, there are several things you can can d
 ###Please review content below:
 
 * [Markdown](https://help.github.com/articles/markdown-basics/)
-* [IPython](http://ipython.org)
+* [Jupyter - fomerly IPython Notebook](https://jupyter.org/)
 * [IGV](http://www.broadinstitute.org/igv/) 
 
 ---
 
 
 ##Computing Environments and Software
-This course will be taught using lab computer or personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages. 
-We will be using the "command-line", specifically the Bash shell. Below is information for this for different operating systems taken from Software Carpentry.
+This course will be taught using lab computers or personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages.  All lab computers should already have the below software installed. **If you are using your own computer here is a list of the software we will be using.**
 
-include
+We will be using the "command-line", specifically the Bash shell. Below is information for this for different operating systems taken from the [Software Carpentry](https://software-carpentry.org/) website.
 
-We will be using Blast 
+### The Bash Shell
+
+_Bash is a commonly-used shell that gives you the power to do simple tasks more quickly._
+
+**Windows**
+
+Download the Git for Windows [installer](https://git-for-windows.github.io/). Run the installer. Important: on the 6th page of the installation wizard (the page titled `Configuring the terminal emulator...`) select `Use Windows' default console window`. This will provide you with both Git and Bash in the Git Bash program.
+
+**Mac OS X**
+
+The default shell in all versions of Mac OS X is bash, so no need to install anything. You access bash from the Terminal (found in `/Applications/Utilities`). You may want to keep Terminal in your dock for this workshop.
+
+**Linux**
+
+The default shell is usually Bash, but if your machine is set up differently you can run it by opening a terminal and typing `bash`. 
+
+---
+
+### Jupyter
+Formerly IPython Notebook
+
+Installation instructions are available [here](http://jupyter.readthedocs.org/en/latest/install.html). If you are new to Python and Jupyter, it is recommended you use [Anaconda](http://jupyter.readthedocs.org/en/latest/install.html#if-you-are-new-to-python-and-jupyter).  
+
+On a Mac, there is a stand alone version of the notebook - [Pineapple](https://nwhitehead.github.io/pineapple/)
+
+---
 
 
-We will be using a limited amount of R. Below is information for this for different operating systems taken from Software Carpentry.
 
-include
+### BLAST
 
+The newest version of BLAST+ for all operating systems is available @ <ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/>
 
-Bedtools
+--- 
 
-IGV
+### R
+_R is a programming language that is especially powerful for data exploration, visualization, and statistical analysis._
 
+Below is information for this for different operating systems taken from the [Software Carpentry](https://software-carpentry.org/) website.
 
-There are a number of programs that will be used that we might not actually run at full production level during the course given time and or processor constraints. It would be fine to install these to get familar with parameters
+**Windows**
 
-- BSMAP
-- Trinity
-- Tophat
-- FastQC
-- Trimmomatic
+Install R by downloading and running [this .exe](http://cran.r-project.org/bin/windows/base/release.htm) file from [CRAN](http://cran.r-project.org/index.html). Also, please install the [RStudio IDE](http://www.rstudio.com/ide/download/desktop).
+
+**Mac OS X**
+
+Install R by downloading and running [this .pkg file](http://cran.r-project.org/bin/macosx/R-latest.pkg) from [CRAN](http://cran.r-project.org/index.html). Also, please install the [RStudio IDE](http://www.rstudio.com/ide/download/desktop).
+
+**Linux**
+
+You can download the binary files for your distribution from [CRAN](http://www.rstudio.com/ide/download/desktop). Or you can use your package manager (e.g. for Debian/Ubuntu run `sudo apt-get install r-base` and for Fedora run `sudo yum install R`). Also, please install the [RStudio IDE](http://www.rstudio.com/ide/download/desktop).
+
+---
+
+### Bedtools
+"Collectively, the bedtools utilities are a swiss-army knife of tools for a wide-range of genomics analysis tasks"
+
+Available for download @ <https://github.com/arq5x/bedtools2/releases> 
+_Likely only available for Linux and Mac OS_
+
+---
+
+### IGV
+"high-performance visualization tool for interactive exploration of large, integrated genomic datasets"
+
+To download the software you will need to register. See <https://www.broadinstitute.org/software/igv/log-in>.
+
+---
+
+**There are a number of programs that will be used that we might not actually run at full production level during the course given time and or processor constraints**. It would be fine to install these to get familar with parameters
+
+- [BSMAP](https://code.google.com/p/bsmap/)
+- [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
+- [Tophat](https://ccb.jhu.edu/software/tophat/index.shtml)
+- [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+- [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
 - 
 Here is a list of free web services we will likely use during the course
 
-- David
-- Revigo
-- 
+- [DAVID](https://david.ncifcrf.gov/)    
+- [Revigo](http://revigo.irb.hr/)
+
+---
 
 ###Recommended Reading Material (not required for course)
 
@@ -63,5 +119,5 @@ Here is a list of free web services we will likely use during the course
 
 ###Other educational resources
 
-
+updated soon
 
