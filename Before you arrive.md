@@ -153,7 +153,8 @@ Here is a list of free web services we will likely use during the course
 
 ---
 
-###Recommended Reading Material (not required for course)
+###Recommended Reading Material 
+(not required for course)
 
 > [Bioinformatics Data Skills](http://shop.oreilly.com/product/0636920030157.do):
 > Reproducible and Robust Research with Open Source Tools     
