@@ -11,7 +11,7 @@ If you have the time prior to the course, there are several things you can can d
 ###Please review these webpages:
 
 * [Markdown](https://help.github.com/articles/markdown-basics/)
-* [Jupyter - fomerly IPython Notebook](https://jupyter.org/)
+* [Jupyter](https://jupyter.org/) -  formerly IPython Notebook
 * [IGV](http://www.broadinstitute.org/igv/) 
 
 ---
@@ -21,12 +21,12 @@ If you have the time prior to the course, there are several things you can can d
 This course will be taught using lab computers or personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages.  All lab computers should already have the below software installed. **If you are using your own computer here is a list of the software we will be using.**
 
 ---
-### Text Editor
+
+### Text Editors
 A good text editor will be very useful. Ther are several built in options with nano recommended by [Software Carpentry](https://software-carpentry.org/). For this course I suggest stand alone applications. 
 
 **Windows**
 
-- [MarkdownPad](http://markdownpad.com/)
 - [Notepad++](http://notepad-plus-plus.org/)
 - [Sublime Text](http://www.sublimetext.com/)
 
@@ -37,14 +37,28 @@ A good text editor will be very useful. Ther are several built in options with n
 -  [Sublime Text](http://www.sublimetext.com/)
 
 
-**Linux**
-- [Gedit](https://wiki.gnome.org/Apps/Gedit)
+**Linux**    
+
+- [Gedit](https://wiki.gnome.org/Apps/Gedit)     
 - [Kate](http://kate-editor.org/)
 - [Sublime Text](http://www.sublimetext.com/)
 
 
 ---
 
+### Markdown Editors
+We will use [Markdown](https://help.github.com/articles/markdown-basics/).  Below are some recommended editors. Text editors above would also work.
+
+**Windows**
+
+- [MarkdownPad](http://markdownpad.com/)
+
+**Mac OS X**
+
+- [Byword](http://bywordapp.com/)
+- [Mou](http://25.io/mou/)
+
+---
 
 We will be using the "command-line", specifically the Bash shell. Below is information for this for different operating systems taken from the [Software Carpentry](https://software-carpentry.org/) website.
 
@@ -116,6 +130,8 @@ _Likely only available for Linux and Mac OS_
 To download the software you will need to register. See <https://www.broadinstitute.org/software/igv/log-in>.
 
 ---
+
+### More Software 
 
 **There are a number of programs that will be used that we might not actually run at full production level during the course given time and or processor constraints**. It would be fine to install these to get familar with parameters
 
