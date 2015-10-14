@@ -182,5 +182,5 @@ Here is a list of free web services we will likely use during the course
 
 ###Other educational resources
 
-updated soon
-
+- [Sofware Carpentry Lessons](http://software-carpentry.org/lessons.html)
+- [RNA-Seq Methods and Algorithms](https://www.youtube.com/playlist?list=PL-0S9LiUi0vhjynujVZw34RKmUo6vPmVd) (2015 iPlant Workshop @ UC Davis)
