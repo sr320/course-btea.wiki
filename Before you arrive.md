@@ -1,5 +1,3 @@
-#Before you arrive
-
 If you have the time prior to the course, there are several things you can can do to get prepared for the course. These items are mostly getting accounts with web services. There is also a full list of software we plan to use in the event you wish to use your own computer.
 
 ###Please get an account with following online services:
