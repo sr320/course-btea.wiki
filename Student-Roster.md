@@ -6,4 +6,4 @@ Miguel del Rio - mdelrio@cicese.mx
 Fabiola Lafarga - flafarga@cicese.mx
 Paola Batta Lona - pbatta@cicese.mx
 Clarissa Galindo - cgalindo@cicese.mx
-Ricardo Perea  -perear@uabc.edu.mx dont to forget the other room :+1: 
+Ricardo Perea  -perear@uabc.edu.mx dont to forget the other room :)
