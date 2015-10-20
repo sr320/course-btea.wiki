@@ -20,3 +20,4 @@ Javier Robles Flores - javier.robles@uabc.edu.mx
 César A. Ruiz Verdugo - cruiz@uabcs.mx
 Patricia Gayo de Linos - patricia.glinos@gmail.com
 Astrid Luna - astridluna09@gmail.com
+Eugenio Carpizo Ituarte - ecarpizo@gmail.com
