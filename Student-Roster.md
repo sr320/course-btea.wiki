@@ -1,6 +1,6 @@
 Please add your Name and email below.
 
-Steven Roberts  -  sr320@uw.edu             
+Steven Roberts  -  sr320@uw.edu       :sunglasses:      
 Maider Justel - maiderjustel@gmail.com         
 
 Miguel del Rio - mdelrio@cicese.mx
