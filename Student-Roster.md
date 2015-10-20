@@ -17,3 +17,4 @@ jazmin castro jazmin.castro.guevara@gmail.com
 Carla Uranga - curanga@cicese.edu.mx
 Javier Robles Flores - javier.robles@uabc.edu.mx
 César A. Ruiz Verdugo - cruiz@uabcs.mx
+Patricia Gayo de Linos - patricia.glinos@gmail.com
