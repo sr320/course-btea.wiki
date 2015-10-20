@@ -4,7 +4,7 @@ Steven Roberts  -  sr320@uw.edu
 Maider Justel - maiderjustel@gmail.com         
 Miguel del Rio - mdelrio@cicese.mx
 Fabiola Lafarga - flafarga@cicese.mx
-Paola Batta Lona - pbatta@cicese.mx
+Paola Batta Lona - pbatta@cicese.mx :bowtie:
 Clarissa Galindo - cgalindo@cicese.mx
 Ricardo Perea  -perear@uabc.edu.mx dont to forget the other room :+1: 
 Rocio Guerrero - rocio.guerrero@uabc.edu.mx
