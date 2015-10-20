@@ -24,3 +24,4 @@ Eugenio Carpizo Ituarte - ecarpizo@gmail.com
 Pablo Fuentes - pfuentes@cicese.edu.mx
 Alejandro Cisterna - cisterna@cicese.edu.mx
 Pedro Cruz pcruz@cibnor.mx
+Anaid Saavedra -asaavedr@cicese.edu.mx
