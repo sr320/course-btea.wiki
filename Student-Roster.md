@@ -1,6 +1,6 @@
 Please add your Name and email below.
 
-1. Steven Roberts  -  sr320@uw.edu             
+Steven Roberts  -  sr320@uw.edu             
 Maider Justel - maiderjustel@gmail.com         
 Miguel del Rio - mdelrio@cicese.mx
 Fabiola Lafarga - flafarga@cicese.mx
@@ -15,3 +15,4 @@ Briceida covarrubias mcovarru@cicese.edu.mx
 Leonel Pérez Carrasco - leoperez@cicese.edu.mx
 jazmin castro jazmin.castro.guevara@gmail.com
 Carla Uranga - curanga@cicese.edu.mx
+Javier Robles Flores - javier.robles@uabc.edu.mx
