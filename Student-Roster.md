@@ -12,3 +12,4 @@ David Martinez dmartinez4uabc.edu.mx
 Laura López - lilopez@cicese.edu.mx
 Andrea Figueroa Montiel figuerm@cicese.edu.mx
 Briceida covarrubias mcovarru@cicese.edu.mx
+Leonel Pérez Carrasco - leoperez@cicese.edu.mx
