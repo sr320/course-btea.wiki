@@ -8,3 +8,4 @@ Paola Batta Lona - pbatta@cicese.mx
 Clarissa Galindo - cgalindo@cicese.mx
 Ricardo Perea  -perear@uabc.edu.mx dont to forget the other room :+1: 
 Rocio Guerrero - rocio.guerrero@uabc.edu.mx
+David Martinez dmartinez4uabc.edu.mx
