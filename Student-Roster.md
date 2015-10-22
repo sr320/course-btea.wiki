@@ -25,4 +25,5 @@ Anaid Saavedra -asaavedr@cicese.edu.mx
 Victor Lopez - jvlopez@pg.cibnor.mx    
 Edgar A. López Landavery - edlopez@cicese.edu.mx   
 Carmen E. Vargas Peralta- cevargas@cicese.edu.mx
+
 Ivone Giffard Mena- igiffard@uabc.edu.mx 
